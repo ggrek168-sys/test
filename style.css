@@ -1,0 +1,150 @@
+/* Ustawienia globalne i import czcionki */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    /* WAŻNE: TŁO
+      Wklej tutaj poprawną ścieżkę do swojego obrazka `obraz.jpg`.
+      Jeśli obraz.jpg jest w tym samym folderze co plik CSS, wystarczy url('obraz.jpg').
+    */
+    background-image: url('dupa.jpg'); /* <-- ZMIEŃ ŚCIEŻKĘ DO SWOJEGO PLIKU */
+    
+    background-size: cover;
+    background-position: center;
+}
+
+/* Kontener formularza z efektem "Glassmorphism" */
+.login-container {
+    width: 420px;
+    /* Lekko przezroczyste białe tło */
+    background: rgba(255, 255, 255, 0.1);
+    /* Rozmycie tła pod elementem */
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px); /* Dla wsparcia Safari */
+    
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 30px 40px;
+    color: #fff;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h1 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+    /* Kolor tytułu "Login" z obrazka */
+    color: #fff; 
+}
+
+/* Grupa input + ikona */
+.input-group {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 25px 0;
+}
+
+.input-group input {
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2); /* Lekko przezroczyste pole */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    outline: none;
+    padding: 0 45px 0 20px; /* Miejsce na ikonę po prawej */
+    font-size: 16px;
+    color: #fff;
+}
+
+/* Styl dla tekstu "placeholder" */
+.input-group input::placeholder {
+    color: #eee;
+}
+
+/* Ikona w polu input */
+.input-group i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    /* Kolor ikon z obrazka */
+    color: #333; 
+}
+
+/* Opcje "Remember me" i "Forgot Password" */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14.5px;
+    margin: -10px 0 15px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    color: #eee;
+}
+
+.options input[type="checkbox"] {
+    accent-color: #fff; /* Kolor "ptaszka" */
+    margin-right: 5px;
+}
+
+.options a {
+    color: #eee;
+    text-decoration: none;
+}
+
+.options a:hover {
+    text-decoration: underline;
+}
+
+/* Główny przycisk "Login" */
+button {
+    width: 100%;
+    height: 45px;
+    background: #fff; /* Białe tło */
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    /* Ciemny fioletowy tekst na przycisku */
+    color: #333; 
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #f0f0f0; /* Lekko szary przy najechaniu */
+}
+
+/* Link do rejestracji na dole */
+.register-link {
+    font-size: 14.5px;
+    text-align: center;
+    margin-top: 20px;
+    color: #eee;
+}
+
+.register-link a {
+    color: #fff; /* Jaśniejszy link */
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
